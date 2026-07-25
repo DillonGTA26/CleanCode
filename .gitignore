@@ -1,0 +1,42 @@
+## Eine komprimierte .gitignore für Visual Studio & C#
+
+# Kompilate und Build-Ausgaben
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+x64/
+x86/
+bbin/
+bin/
+obj/
+
+# Visual Studio temporäre Dateien und Arbeitsdaten
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains IDEs (falls genutzt)
+.idea/
+
+# VS Code (falls genutzt)
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# NuGet Pakete
+*.nupkg
+**/packages/
+!**/packages/repositories.config
+
+# Lokale Konfigurationsdateien (Geheimnisse/User-Secrets)
+secrets.json
+*.usersecrets
+
+# Logdateien und Crashdumps
+*.log
+*.crash
+clsid.inf
